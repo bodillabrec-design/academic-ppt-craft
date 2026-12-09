@@ -1,0 +1,15 @@
+{
+  "name": "crimson_red",
+  "description": "高校院系红系校色答辩标杆风：32pt标题 + 18-22pt正文 + 纯白无填充黑细圆角框/开放画布 + #A5300F学院暗砖红胶囊 + #02549D深蓝对比辅色",
+  "primary": "A5300F",
+  "accent": "02549D",
+  "ink": "000000",
+  "body": "000000",
+  "surface": "FFFFFF",
+  "font_cn": "Microsoft YaHei",
+  "font_en": "Arial",
+  "font_serif": "Times New Roman",
+  "margin_x": 0.48,
+  "divider_y": 0.96,
+  "content_top": 1.12
+}

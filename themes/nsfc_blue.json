@@ -1,0 +1,15 @@
+{
+  "name": "nsfc_blue",
+  "description": "国自然/人才与学位答辩经典蓝红标杆风：32pt标题 + 18-22pt正文 + 纯白无填充黑细圆角框 + #02549D学术深蓝跨框胶囊 + #C00000学术正红重点词",
+  "primary": "02549D",
+  "accent": "C00000",
+  "ink": "000000",
+  "body": "000000",
+  "surface": "FFFFFF",
+  "font_cn": "Microsoft YaHei",
+  "font_en": "Arial",
+  "font_serif": "Times New Roman",
+  "margin_x": 0.48,
+  "divider_y": 0.96,
+  "content_top": 1.12
+}
